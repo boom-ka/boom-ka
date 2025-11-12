@@ -3,7 +3,7 @@
 🎓 **Computer Science Engineering Student at PES University (2022–2026)**  
 💡 Passionate about **Machine Learning, Computer Vision, and Generative AI**  
 🌍 Based in **Bangalore, India**  
-📫 Reach me at: [kanhavedant@gmail.com](mailto:)  
+📫 Reach me at: [@gmail.com](mailto:)  
 🔗 [LinkedIn](https://www.linkedin.com/in/vedant-singh-510b08325) | [GitHub](https://github.com/boom-ka)
 
 ---
